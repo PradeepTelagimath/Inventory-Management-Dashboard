@@ -1,0 +1,6 @@
+Product,Category,Supplier,Warehouse,Stock,Price,Sales,Purchase_Date,Sales_Date
+Laptop,Electronics,Supplier A,W1,50,60000,30,2024-01-01,2024-03-01
+Mouse,Electronics,Supplier B,W2,200,500,150,2024-02-01,2024-03-10
+Chair,Furniture,Supplier C,W1,80,3000,40,2024-01-15,2024-03-15
+Table,Furniture,Supplier C,W2,40,7000,20,2024-01-20,2024-03-20
+Phone,Electronics,Supplier A,W3,100,20000,70,2024-02-10,2024-03-25
